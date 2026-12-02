@@ -7,11 +7,6 @@ import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 META = {
-    "peptider-muskeltillvaxt": {
-        "title": "Peptider för muskeltillväxt – vad visar forskningen?",
-        "summary": "Vilka peptider brukar nämnas för muskeltillväxt, vad visar studierna och vad säger svensk lag? En källhänvisad genomgång av ipamorelin, CJC-1295, BPC-157, kollagenpeptider med flera.",
-        "updated": "2026-12-03",
-    },
     "ghk-cu-guide": {
         "title": "GHK-Cu (kopparpeptid): guide till hud, hår och serum",
         "summary": "Vad är GHK-Cu och fungerar kopparpeptider? Genomgång av forskningen om GHK-Cu för hud, rynkor och hår, skillnaden mellan serum och injektion och vad du bör tänka på.",
