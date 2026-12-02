@@ -2,7 +2,7 @@ import Link from 'next/link';
 import PageHero from '../components/PageHero';
 
 export const metadata = {
-  title: 'Peptidforskning – Evidens, studier och aktuell vetenskap | Peptidinfo',
+  title: 'Peptidforskning – Evidens, studier och aktuell vetenskap',
   description: 'Genomgång av kliniska studier, fas-prövningar och aktuell forskning om peptider. Vi skiljer tydligt mellan bevisad effekt och pågående teorier.',
   openGraph: {
     title: 'Peptidforskning | Peptidinfo',

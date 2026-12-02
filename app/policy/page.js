@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Integritet och policy | Peptidinfo',
+  title: 'Integritet och policy',
   description: 'Peptidinfos integritetspolicy och användarvillkor. Information om cookies, datainsamling och hur vi hanterar dina uppgifter.',
   openGraph: {
     title: 'Integritetspolicy | Peptidinfo',

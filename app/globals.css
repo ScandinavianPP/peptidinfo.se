@@ -1711,3 +1711,41 @@ article.article-page a:hover {
 }
 
 
+
+/* ── Partner box (sponsored links, clearly labelled) ── */
+.partner-box {
+  margin: 40px 0 8px;
+  padding: 24px 26px;
+  border: 1px solid #d9e2ec;
+  border-radius: 14px;
+  background: #f7f9fc;
+}
+.partner-box-head h3 { margin: 6px 0 8px; font-size: 1.15rem; }
+.partner-box-head p { margin: 0 0 16px; color: #4a5866; font-size: 0.95rem; }
+.partner-box-head a { color: inherit; text-decoration: underline; }
+.partner-label {
+  display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: #6b5a00; background: #fff3c4; border-radius: 999px; padding: 3px 10px;
+}
+.partner-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.partner-list a {
+  display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px;
+  background: #fff; border: 1px solid #e3e9f0; text-decoration: none; color: #1b2733; transition: border-color .2s, box-shadow .2s;
+}
+.partner-list a:hover { border-color: #9fb6cf; box-shadow: 0 4px 14px rgba(15,40,70,.08); }
+.partner-flag { font-size: 1.4rem; line-height: 1; }
+.partner-list strong { display: block; font-size: 0.92rem; }
+.partner-list small { color: #66788a; font-size: 0.8rem; }
+.partner-note { margin: 14px 0 0; font-size: 0.82rem; color: #66788a; }
+
+/* ── Sources & notices in articles ── */
+.article-content .sources { margin-top: 36px; padding-top: 18px; border-top: 1px solid #e3e9f0; font-size: 0.92rem; }
+.article-content .sources ol { padding-left: 20px; }
+.article-content .sources li { margin-bottom: 8px; color: #4a5866; }
+.article-content .legal-box {
+  background: #fff4f2; border: 1px solid #f3c7bf; border-radius: 12px; padding: 16px 18px; margin: 22px 0;
+}
+.article-content .evidence-table { width: 100%; border-collapse: collapse; margin: 18px 0 24px; font-size: 0.93rem; }
+.article-content .evidence-table th, .article-content .evidence-table td { border: 1px solid #e3e9f0; padding: 9px 11px; text-align: left; vertical-align: top; }
+.article-content .evidence-table th { background: #f2f6fa; }
+.article-content .updated-note { font-size: 0.88rem; color: #66788a; }

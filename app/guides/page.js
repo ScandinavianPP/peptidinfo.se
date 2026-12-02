@@ -3,7 +3,7 @@ import PageHero from '../components/PageHero';
 import { guides } from '../data/guides';
 
 export const metadata = {
-  title: 'Peptidguider – Komplett information om varje peptid | Peptidinfo',
+  title: 'Peptidguider – Komplett information om varje peptid',
   description: 'Djupgående guider om de vanligaste peptiderna – semaglutide, BPC-157, ipamorelin, SS-31 och 15+ till. Evidensbaserad information på svenska.',
   openGraph: {
     title: 'Peptidguider | Peptidinfo',

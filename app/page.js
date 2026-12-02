@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
-import { articles, searchArticles } from './data/articles';
+import { guides as guideList } from './data/guides';
 import { blogArticles, searchBlogArticles } from './data/blog-articles';
 import { blogArticles2, searchBlogArticles2 } from './data/blog-articles-2';
 import PageHero from './components/PageHero';
@@ -27,10 +27,12 @@ export default function HomePage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [openFAQIndex, setOpenFAQIndex] = useState(null);
   
-  const allContent = [...blogArticles2, ...blogArticles, ...articles];
+  // Only editorially written content is listed (old template articles are excluded).
+  const articles = [...guideList, ...blogArticles2, ...blogArticles];
+  const allContent = [...blogArticles2, ...blogArticles];
   const featuredArticles = allContent.slice(0, 6);
   const filteredArticles = searchQuery
-    ? [...searchBlogArticles2(searchQuery), ...searchBlogArticles(searchQuery), ...searchArticles(searchQuery)]
+    ? [...searchBlogArticles2(searchQuery), ...searchBlogArticles(searchQuery)]
     : featuredArticles;
 
   const faqItems = [
@@ -52,11 +54,11 @@ export default function HomePage() {
     },
     {
       question: 'Kan peptider öka muskeluppbyggnad?',
-      answer: 'Ja, peptider som ipamorelin, CJC 1295 och andra GH-stimulerare kan stödja muskeluppbyggnad genom att öka tillväxthormonnivåer. Resultaten varierar och måste kombineras med träning och kost.'
+      answer: 'GH-frisättande peptider som ipamorelin och CJC-1295 höjer tillväxthormon i studier, men det saknas bra humanstudier på muskeltillväxt. I Sverige räknas de dessutom som dopningsmedel enligt lag (1991:1969). Läs vår guide om peptider och muskeltillväxt för vad forskningen faktiskt visar.'
     },
     {
       question: 'Var kan jag läsa mer om peptider?',
-      answer: 'Vi erbjuder över 20 detaljerade artiklar om peptider, deras mekanismer, säkerhet och användningsområden. Utforska vårt bibliotek eller besök externa resurser som PubMed för vetenskaplig forskning.'
+      answer: 'Vi erbjuder över 75 artiklar och guider om peptider, deras mekanismer, säkerhet och användningsområden. Utforska vårt bibliotek eller besök externa resurser som PubMed för vetenskaplig forskning.'
     }
   ];
 
@@ -101,7 +103,7 @@ export default function HomePage() {
   const guides = [
     { title: 'Nybörjarguide', slug: 'vad-ar-peptider', desc: 'Förstå grunderna om peptider och hur de fungerar' },
     { title: 'Peptider för Muskler', slug: 'peptider-muskeltillvaxt', desc: 'Utforska hur peptider stödjer muskeluppbyggnad och styrka' },
-    { title: 'Säkerhet & Forskning', slug: 'peptidforskning-2026', desc: 'Läs om senaste rönen och säkerhetsprofiler' }
+    { title: 'Säkerhet & biverkningar', slug: 'peptider-biverkningar', desc: 'Vad forskningen säger om risker och biverkningar' }
   ];
 
   return (
@@ -109,8 +111,8 @@ export default function HomePage() {
       <PageHero
         badge="Kunskapshub om peptider"
         title="Peptidinfo – En informerad kunskapskälla"
-        subtitle="Evidensbaserad information om peptider, forskning och hälsooptimering – utan marknadsföring eller överdrifter."
-        pills={['150+ artiklar & guider', 'Peer-reviewed källor', 'Uppdaterat 2026', 'Skrivet på svenska']}
+        subtitle="Evidensbaserad information om peptider och peptidforskning – med källhänvisningar och utan överdrifter."
+        pills={['75+ artiklar & guider', 'Källhänvisat', 'Uppdaterat 2026', 'Skrivet på svenska']}
         theme="blue"
         disclaimer="Utbildningssyfte – ej medicinsk rådgivning. Konsultera alltid läkare."
       />

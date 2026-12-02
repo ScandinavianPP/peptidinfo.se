@@ -1,30 +1,33 @@
 import { NextResponse } from 'next/server';
-import { articles } from '../data/articles';
+import { guides } from '../data/guides';
+import { blogArticles } from '../data/blog-articles';
+import { blogArticles2 } from '../data/blog-articles-2';
 
+// Only real, editorially written pages are listed. The old auto-generated
+// template articles in data/articles.js are noindexed and left out on purpose.
 export async function GET() {
   const baseUrl = 'https://peptidinfo.se';
 
-  const staticRoutes = [
-    `${baseUrl}/`,
-    `${baseUrl}/faq`,
-    `${baseUrl}/about`,
-  ];
+  const staticRoutes = ['/', '/vad-ar-peptider', '/guides', '/forskning', '/faq', '/about', '/redaktionell-policy', '/kontakt'];
 
-  const dynamicRoutes = [...new Set(articles.map((article) => `${baseUrl}/articles/${article.slug}`))];
+  const items = [...guides, ...blogArticles2, ...blogArticles];
+  const seen = new Set();
+  const articleRoutes = [];
+  for (const a of items) {
+    if (seen.has(a.slug)) continue;
+    seen.add(a.slug);
+    articleRoutes.push({ loc: `${baseUrl}/articles/${a.slug}`, lastmod: a.updated || a.date });
+  }
+
+  const urls = [
+    ...staticRoutes.map((p) => `<url><loc>${baseUrl}${p}</loc></url>`),
+    ...articleRoutes.map((r) => `<url><loc>${r.loc}</loc>${r.lastmod ? `<lastmod>${r.lastmod}</lastmod>` : ''}</url>`),
+  ];
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  ${staticRoutes
-    .concat(dynamicRoutes)
-    .map((url) => {
-      return `<url><loc>${url}</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>`;
-    })
-    .join('')}
+${urls.join('\n')}
 </urlset>`;
 
-  return new NextResponse(sitemap, {
-    headers: {
-      'Content-Type': 'application/xml',
-    },
-  });
+  return new NextResponse(sitemap, { headers: { 'Content-Type': 'application/xml' } });
 }

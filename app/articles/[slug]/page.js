@@ -5,6 +5,14 @@ import { guides, getGuideBySlug } from '../../data/guides';
 import { blogArticles, getBlogArticleBySlug } from '../../data/blog-articles';
 import { blogArticles2, getBlogArticle2BySlug } from '../../data/blog-articles-2';
 import PageHero from '../../components/PageHero';
+import PartnerBox from '../../components/PartnerBox';
+import { PARTNER_BOX_SLUGS, markPartnerLinks } from '../../lib/partners';
+
+// Old auto-generated template articles (only present in data/articles.js) are kept reachable
+// but excluded from Google's index until they are rewritten.
+function isTemplateOnly(slug) {
+  return !getGuideBySlug(slug) && !getBlogArticleBySlug(slug) && !getBlogArticle2BySlug(slug) && !!getArticleBySlug(slug);
+}
 
 export async function generateStaticParams() {
   const articleParams = articles.map((a) => ({ slug: a.slug }));
@@ -19,8 +27,10 @@ export function generateMetadata({ params }) {
   if (!item) return { title: 'Artikel hittades inte – Peptidinfo' };
 
   return {
-    title: `${item.title} | Peptidinfo`,
+    title: item.title,
     description: item.summary,
+    alternates: { canonical: `https://peptidinfo.se/articles/${item.slug}` },
+    ...(isTemplateOnly(params.slug) ? { robots: { index: false, follow: false } } : {}),
     openGraph: {
       title: `${item.title} | Peptidinfo`,
       description: item.summary,
@@ -49,6 +59,7 @@ export default function ArticlePage({ params }) {
     headline: item.title,
     description: item.summary,
     datePublished: item.date || '2026-01-01',
+    dateModified: item.updated || item.date || '2026-01-01',
     author: { '@type': 'Organization', name: 'Peptidinfo', url: 'https://peptidinfo.se' },
     publisher: { '@type': 'Organization', name: 'Peptidinfo', url: 'https://peptidinfo.se' },
     mainEntityOfPage: {
@@ -59,7 +70,9 @@ export default function ArticlePage({ params }) {
 
   const pills = [
     ...(item.category ? [item.category] : []),
-    ...(item.date ? [new Date(item.date).toLocaleDateString('sv-SE', { year: 'numeric', month: 'long' })] : []),
+    ...(item.updated
+      ? ['Uppdaterad ' + new Date(item.updated).toLocaleDateString('sv-SE', { year: 'numeric', month: 'long', day: 'numeric' })]
+      : item.date ? [new Date(item.date).toLocaleDateString('sv-SE', { year: 'numeric', month: 'long' })] : []),
     'Peptidinfo Redaktion',
   ];
 
@@ -84,11 +97,13 @@ export default function ArticlePage({ params }) {
 
       <div className="container">
         <article className="article-page">
-          <div className="article-content" dangerouslySetInnerHTML={{ __html: item.content }} />
+          <div className="article-content" dangerouslySetInnerHTML={{ __html: markPartnerLinks(item.content) }} />
+
+          {PARTNER_BOX_SLUGS.has(item.slug) && <PartnerBox />}
 
           <footer className="article-footer">
             <div className="disclaimer-box">
-              <strong>Ansvarsfriskrivning:</strong> Innehållet på Peptidinfo är uteslutande för utbildningssyfte och vetenskaplig information. Det utgör inte medicinsk rådgivning och ersätter inte konsultation med legitimerad läkare eller annan behörig vårdpersonal. Konsultera alltid en läkare innan du använder något ämne eller substans som diskuteras på denna webbplats.
+              <strong>Ansvarsfriskrivning:</strong> Peptidinfo har kommersiella samarbeten med butiker; partnerlänkar är märkta och påverkar inte artiklarnas innehåll (<Link href="/redaktionell-policy">redaktionell policy</Link>). Innehållet på Peptidinfo är uteslutande för utbildningssyfte och vetenskaplig information. Det utgör inte medicinsk rådgivning och ersätter inte konsultation med legitimerad läkare eller annan behörig vårdpersonal. Konsultera alltid en läkare innan du använder något ämne eller substans som diskuteras på denna webbplats.
             </div>
             <div className="article-nav">
               <Link href={isGuide ? '/guides' : '/'} className="btn-back">

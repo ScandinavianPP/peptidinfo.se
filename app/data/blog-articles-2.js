@@ -1,3 +1,4 @@
+import { applyRewrites } from './rewrites';
 export const blogArticles2 = [
   {
     slug: 'peptider-biohacking',
@@ -885,3 +886,7 @@ export function searchBlogArticles2(query) {
     a.category.toLowerCase().includes(q)
   );
 }
+
+
+// Apply hand-written rewrites (see _content/ and scripts/build-rewrites.py).
+applyRewrites(blogArticles2, { addNew: true });

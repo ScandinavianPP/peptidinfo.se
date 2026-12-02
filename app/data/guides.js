@@ -1,3 +1,4 @@
+import { applyRewrites } from './rewrites';
 // guides.js - Swedish peptide guide articles for peptidinfo.se
 
 export const guides = [
@@ -464,7 +465,7 @@ export const guides = [
 <h2>Var befinner sig retatrutid nu?</h2>
 <p>Eli Lilly (tillverkaren) har inlett fas 3-programmet TRIUMPH för fetma och TRIUMPH-DM för typ 2-diabetes. Regulatory submission förväntas 2026–2027. Om fas 3 bekräftar fas 2-data kan retatrutid bli det effektivaste icke-kirurgiska viktnedgångsalternativet som finns.</p>
 
-<p>Du kan läsa mer om retatrutid och liknande experimentella peptider hos <a href="https://www.penpeptider.com/products/retatrutide-6mg" target="_blank" rel="noopener noreferrer">Retatrutide hos Penpeptider</a>.</p>
+<p>Retatrutid är ett läkemedel under utveckling och inte godkänt för användning. Följ den kliniska utvecklingen via <a href="https://clinicaltrials.gov/search?term=retatrutide" target="_blank" rel="noopener">ClinicalTrials.gov</a>.</p>
 
 <h2>Jämförelse med kirurgiska alternativ</h2>
 <p>Bariatrisk kirurgi (gastric bypass, sleeve gastrektomi) ger typiskt 25–35% viktnedgång med bibehållen effekt långsiktigt. Retatrutids 24% i fas 2 börjar närma sig dessa siffror, men långtidsdata saknas. Kirurgi medför permanent anatomisk förändring och operationsrisker som retatrutid inte har.</p>
@@ -1805,3 +1806,7 @@ export function searchGuides(query) {
     guide.content.toLowerCase().includes(q)
   );
 }
+
+
+// Apply hand-written rewrites (see _content/ and scripts/build-rewrites.py).
+applyRewrites(guides);

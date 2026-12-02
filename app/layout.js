@@ -79,7 +79,8 @@ export default function RootLayout({ children }) {
           <div className="footer-container">
             <div className="footer-section">
               <h4>Om Peptidinfo</h4>
-              <p>En neutral, forskningsbaserad informationshub om peptider, utbildning och säkerhet. Vi strävar efter högsta kvalitet i all innehål.</p>
+              <p>En forskningsbaserad kunskapsbas om peptider, utbildning och säkerhet – med källhänvisningar till publicerad forskning.</p>
+              <p style={{fontSize: '0.85rem', color: '#666'}}>Peptidinfo har kommersiella samarbeten med butiker. Partnerlänkar är märkta och påverkar inte innehållet. <Link href="/redaktionell-policy">Läs mer</Link>.</p>
             </div>
             
             <div className="footer-section">
@@ -87,6 +88,7 @@ export default function RootLayout({ children }) {
               <ul style={{listStyle: 'none', padding: 0}}>
                 <li><Link href="/about">Om sidan</Link></li>
                 <li><Link href="/kontakt">Kontakt</Link></li>
+                <li><Link href="/redaktionell-policy">Redaktionell policy</Link></li>
                 <li><Link href="/policy">Integritet och policy</Link></li>
               </ul>
             </div>
