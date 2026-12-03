@@ -1,5 +1,5 @@
 // Wordmarks for sources that Peptidinfo actually cites in its articles.
-// Neutral, monochrome wordmarks (not official logo files) – a mention does not imply endorsement.
+// Colour wordmarks (not official logo files) – a mention does not imply endorsement.
 
 const SOURCES = [
   { name: 'PubMed', sub: 'National Library of Medicine', url: 'https://pubmed.ncbi.nlm.nih.gov/', color: '#20558a', mark: 'pubmed' },
@@ -9,6 +9,10 @@ const SOURCES = [
   { name: 'Läkemedelsverket', sub: 'Swedish Medical Products Agency', url: 'https://www.lakemedelsverket.se/', color: '#003865', mark: 'lv' },
   { name: 'Tullverket', sub: 'Swedish Customs', url: 'https://www.tullverket.se/', color: '#004b87', mark: 'tull' },
   { name: 'WADA', sub: 'World Anti-Doping Agency', url: 'https://www.wada-ama.org/', color: '#0a2240', mark: 'wada' },
+  { name: 'EUR-Lex', sub: 'EU-rätt', url: 'https://eur-lex.europa.eu/', color: '#004494', mark: 'eu' },
+  { name: 'EU-domstolen', sub: 'Curia', url: 'https://curia.europa.eu/', color: '#7b1c2e', mark: 'eu' },
+  { name: 'ECHA', sub: 'European Chemicals Agency', url: 'https://echa.europa.eu/', color: '#0c5c8c', mark: 'echa' },
+  { name: 'Riksdagen', sub: 'Svensk författningssamling', url: 'https://www.riksdagen.se/', color: '#004b7c', mark: 'riksdag' },
   { name: 'FDA', sub: 'U.S. Food & Drug Administration', url: 'https://www.fda.gov/', color: '#007cba', mark: 'fda' },
   { name: 'Br J Sports Med', sub: 'BMJ', url: 'https://bjsm.bmj.com/', color: '#2a6ebb', mark: 'journal' },
   { name: 'J Clin Endocrinol Metab', sub: 'Endocrine Society', url: 'https://academic.oup.com/jcem', color: '#1d4f91', mark: 'journal' },
@@ -35,6 +39,12 @@ function Mark({ type, color }) {
       return (<svg {...p}><circle cx="16" cy="16" r="13" fill={color} /><path d="M8 12l3 9 3-6 2 6 3-6 2 6 3-9" stroke="#fff" strokeWidth="1.9" fill="none" strokeLinejoin="round" /></svg>);
     case 'fda':
       return (<svg {...p}><rect x="2" y="7" width="28" height="18" rx="3" fill="none" stroke={color} strokeWidth="2.4" /><text x="16" y="20.5" textAnchor="middle" fontSize="10" fontWeight="800" fill={color} fontFamily="Arial, sans-serif">FDA</text></svg>);
+    case 'eu':
+      return (<svg {...p}><rect x="2" y="5" width="28" height="22" rx="3" fill={color} />{[0,1,2,3,4,5,6,7,8,9,10,11].map((i)=>{const a=i*Math.PI/6;return <circle key={i} cx={16+7*Math.cos(a)} cy={16+7*Math.sin(a)} r="1.3" fill="#ffcc00" />;})}</svg>);
+    case 'echa':
+      return (<svg {...p}><path d="M12 4h8M13 4v8l-7 13a2 2 0 0 0 1.8 3h16.4a2 2 0 0 0 1.8-3L19 12V4" fill="none" stroke={color} strokeWidth="2.4" strokeLinejoin="round" /><path d="M9 21h14" stroke={color} strokeWidth="2.4" /></svg>);
+    case 'riksdag':
+      return (<svg {...p}><path d="M4 12L16 5l12 7" fill="none" stroke={color} strokeWidth="2.4" strokeLinejoin="round" /><path d="M7 13v10M12 13v10M20 13v10M25 13v10M4 27h24" stroke={color} strokeWidth="2.4" strokeLinecap="round" /></svg>);
     default:
       return (<svg {...p}><path d="M7 5h13l5 5v17H7z" fill="none" stroke={color} strokeWidth="2.2" strokeLinejoin="round" /><path d="M11 14h10M11 18h10M11 22h6" stroke={color} strokeWidth="2" strokeLinecap="round" /></svg>);
   }

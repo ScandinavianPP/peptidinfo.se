@@ -12,6 +12,14 @@ META = {
         "summary": "Vad är GHK-Cu och fungerar kopparpeptider? Genomgång av forskningen om GHK-Cu för hud, rynkor och hår, skillnaden mellan serum och injektion och vad du bör tänka på.",
         "updated": "2026-12-03",
     },
+    "forskningspeptider-lagar-eu": {
+        "title": "Forskningspeptider och lagen – vad gäller i Sverige och EU?",
+        "summary": "Är forskningspeptider lagliga? Genomgång av vad som gäller i Sverige och EU för att sälja, beställa, inneha och forska på peptider – läkemedelslagen, dopningslagen, REACH och reglerna för privatimport.",
+        "category": "Lagar & regler",
+        "date": "2026-12-03",
+        "updated": "2026-12-03",
+        "new": True,
+    },
     "kollagen-och-hudforyngring": {
         "title": "Kollagenpeptider för huden – rynkor, elasticitet och pigmentfläckar",
         "summary": "Vad säger forskningen om kollagenpeptider för huden? Studier och metaanalyser om rynkor, elasticitet och fukt – och vad som saknas för pigmentfläckar och akne.",

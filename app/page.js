@@ -65,7 +65,18 @@ const PRINCIPLES = [
 
 const FAQ = [
   { q: 'Vad är peptider?', a: 'Peptider är korta kedjor av aminosyror – samma byggstenar som proteiner, men kortare. I kroppen fungerar många peptider som signalämnen, till exempel hormoner som insulin och GLP-1.' },
-  { q: 'Är peptider lagliga i Sverige?', a: 'Det beror på peptiden. Vissa är godkända läkemedel och kräver recept, andra omfattas av dopningslagen, och vissa säljs som kosmetika eller kosttillskott. Läs vår artikel om lagar och import för en genomgång.' },
+  { q: 'Är peptider lagliga i Sverige?', a: (<>
+      Det beror på vad peptiden är. "Forskningspeptid" är ingen juridisk kategori – märkningen "research use only" avgör inte vilka regler som gäller.
+      En peptid kan vara ett godkänt läkemedel (receptbelagt, säljs via apotek), ett icke godkänt läkemedel (får inte säljas eller beställas till Sverige),
+      ett dopningsmedel (förbjudet att föra in, sälja, inneha och använda), en kosmetisk ingrediens eller ett kosttillskott.{' '}
+      <Link href="/articles/forskningspeptider-lagar-eu">Läs vår genomgång av vad som gäller i Sverige och EU</Link> för att sälja, beställa, inneha och forska på peptider.
+    </>) },
+  { q: 'Får jag beställa peptider från en butik i ett annat EU-land?', a: (<>
+      Om peptiden räknas som läkemedel får du som privatperson bara beställa den om den är godkänd i säljlandet, köpt på apotek eller motsvarande
+      och godkänd och receptfri i Sverige – eller förskriven av en behörig förskrivare. Från länder utanför EES är det förbjudet.
+      Kosmetika och kosttillskott gäller andra regler.{' '}
+      <Link href="/articles/forskningspeptider-lagar-eu">Läs mer om reglerna</Link>.
+    </>) },
   { q: 'Hur säkra är peptider?', a: 'Säkerheten varierar kraftigt. Godkända läkemedel har studerats i stora kliniska prövningar, medan många andra peptider främst har studerats på djur. Vi redovisar kända biverkningar och evidensläget i varje artikel.' },
   { q: 'Hur vet jag att informationen stämmer?', a: 'Varje artikel har en källförteckning med länkar till studierna, så att du själv kan kontrollera. I vår redaktionella policy beskriver vi hur vi väljer källor och bedömer evidens.' },
   { q: 'Ger ni medicinska råd?', a: 'Nej. Peptidinfo är en kunskapsbas för utbildningssyfte. Kontakta alltid läkare eller apotek innan du använder läkemedel eller kosttillskott.' },
