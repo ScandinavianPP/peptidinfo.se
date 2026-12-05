@@ -4,6 +4,7 @@ import PageHero from '../components/PageHero';
 export const metadata = {
   title: 'Vad är peptider? – Komplett guide till peptiders kemi och funktion',
   description: 'Lär dig allt om peptider: aminosyror, struktur, biologiska funktioner, syntetiska peptider, administrering och lagstatus i Sverige. Evidensbaserad grundguide.',
+  alternates: { canonical: 'https://peptidinfo.se/vad-ar-peptider' },
   keywords: ['vad är peptider', 'peptider förklaring', 'aminosyror', 'peptider kroppen', 'syntetiska peptider', 'peptider Sverige'],
   openGraph: {
     title: 'Vad är peptider? – Komplett guide | Peptidinfo',
