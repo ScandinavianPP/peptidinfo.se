@@ -157,7 +157,7 @@ export default function KontaktPage() {
                 <li><Link href="/faq">→ Vanliga frågor (FAQ)</Link></li>
                 <li><Link href="/guides">→ Peptidguider</Link></li>
                 <li><Link href="/forskning">→ Forskningsöversikt</Link></li>
-                <li><Link href="/articles/vad-ar-peptider">→ Vad är peptider?</Link></li>
+                <li><Link href="/vad-ar-peptider">→ Vad är peptider?</Link></li>
               </ul>
             </div>
 

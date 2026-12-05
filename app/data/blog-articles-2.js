@@ -55,8 +55,8 @@ export const blogArticles2 = [
   },
   {
     slug: 'sermorelin-guide',
-    title: 'Sermorelin – GHRH-analog och klinisk GH-stimulering',
-    summary: 'Sermorelin är en syntetisk analog av GHRH som godkändes av FDA för GH-brist. Förstå hur det skiljer sig från GHRP-peptider och dess kliniska historia.',
+    title: 'Sermorelin: vad är det och hur fungerar det?',
+    summary: 'Vad är sermorelin? Den syntetiska GHRH-analogen godkändes tidigare av FDA för tillväxthormonbrist hos barn. Så verkar sermorelin, hur det skiljer sig från GHRP-peptider och vad forskningen visar.',
     category: 'Specifika peptider',
     date: '2026-01-14',
     content: `<p class="article-intro">Sermorelin är en syntetisk analog av de 29 första aminosyrorna i GHRH (Growth Hormone-Releasing Hormone). Det är historiskt intressant som ett av de första godkända GH-stimulerande läkemedlen, och det representerar ett viktigt benchmark för att förstå GHRH-klassen av peptider.</p>

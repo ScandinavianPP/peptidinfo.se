@@ -289,7 +289,7 @@ export default function ForskningPage() {
           <h2>Fördjupa dig i enskilda peptider</h2>
           <p>
             Gå till våra <Link href="/guides">peptidguider</Link> för djupgående information om varje substans,
-            eller börja med grunderna i <Link href="/articles/vad-ar-peptider">Vad är peptider?</Link>
+            eller börja med grunderna i <Link href="/vad-ar-peptider">Vad är peptider?</Link>
           </p>
         </section>
 

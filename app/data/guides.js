@@ -323,7 +323,7 @@ export const guides = [
 <section class="related-articles">
   <h2>Relaterade artiklar</h2>
   <div class="related-grid">
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
     <a href="/articles/tirzepatide-guide">Tirzepatid – dual agonist</a>
     <a href="/articles/retatrutide-guide">Retatrutid – triple agonist</a>
     <a href="/articles/aod-9604-guide">AOD-9604 – fettnedbrytande peptid</a>
@@ -416,7 +416,7 @@ export const guides = [
   <div class="related-grid">
     <a href="/articles/semaglutide-guide">Semaglutid – komplett guide</a>
     <a href="/articles/retatrutide-guide">Retatrutid – triple agonist</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
     <a href="/articles/aod-9604-guide">AOD-9604</a>
   </div>
 </section>
@@ -489,7 +489,7 @@ export const guides = [
   <div class="related-grid">
     <a href="/articles/semaglutide-guide">Semaglutid</a>
     <a href="/articles/tirzepatide-guide">Tirzepatid</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
     <a href="/articles/aod-9604-guide">AOD-9604</a>
   </div>
 </section>
@@ -588,7 +588,7 @@ export const guides = [
     <a href="/articles/ghrp-2-guide">GHRP-2</a>
     <a href="/articles/hexarelin-guide">Hexarelin</a>
     <a href="/articles/peptider-muskeltillvaxt">Peptider för muskeltillväxt</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
   </div>
 </section>
 `
@@ -677,7 +677,7 @@ export const guides = [
     <a href="/articles/ghrp-2-guide">GHRP-2</a>
     <a href="/articles/hexarelin-guide">Hexarelin</a>
     <a href="/articles/peptider-muskeltillvaxt">Peptider för muskeltillväxt</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
   </div>
 </section>
 `
@@ -774,7 +774,7 @@ export const guides = [
   <div class="related-grid">
     <a href="/articles/tb-500-guide">TB-500 – thymosin beta-4</a>
     <a href="/articles/ghk-cu-guide">GHK-Cu – koppar-peptid</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
     <a href="/articles/peptider-muskeltillvaxt">Peptider för muskeltillväxt</a>
   </div>
 </section>
@@ -861,7 +861,7 @@ export const guides = [
     <a href="/articles/bpc-157-guide">BPC-157</a>
     <a href="/articles/ghk-cu-guide">GHK-Cu – koppar-peptid</a>
     <a href="/articles/epithalon-guide">Epithalon – anti-aging peptid</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
   </div>
 </section>
 `
@@ -946,7 +946,7 @@ export const guides = [
   <div class="related-grid">
     <a href="/articles/ss-31-guide">SS-31 – mitokondriell peptid</a>
     <a href="/articles/epithalon-guide">Epithalon – anti-aging</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
     <a href="/articles/ghk-cu-guide">GHK-Cu</a>
   </div>
 </section>
@@ -1022,7 +1022,7 @@ export const guides = [
     <a href="/articles/mots-c-guide">MOTS-c</a>
     <a href="/articles/epithalon-guide">Epithalon</a>
     <a href="/articles/ghk-cu-guide">GHK-Cu</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
   </div>
 </section>
 `
@@ -1081,7 +1081,7 @@ export const guides = [
   <h2>Relaterade artiklar</h2>
   <div class="related-grid">
     <a href="/articles/pt-141-guide">PT-141</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
     <a href="/articles/selank-guide">Selank</a>
   </div>
 </section>
@@ -1139,7 +1139,7 @@ export const guides = [
   <div class="related-grid">
     <a href="/articles/melanotan-2-guide">Melanotan II</a>
     <a href="/articles/selank-guide">Selank</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
   </div>
 </section>
 `
@@ -1214,7 +1214,7 @@ export const guides = [
   <h2>Relaterade artiklar</h2>
   <div class="related-grid">
     <a href="/articles/semax-guide">Semax – nootropisk peptid</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
     <a href="/articles/epithalon-guide">Epithalon</a>
   </div>
 </section>
@@ -1289,7 +1289,7 @@ export const guides = [
   <div class="related-grid">
     <a href="/articles/selank-guide">Selank – anxiolytisk peptid</a>
     <a href="/articles/epithalon-guide">Epithalon</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
   </div>
 </section>
 `
@@ -1339,7 +1339,7 @@ export const guides = [
 </ul>
 
 <h2>Kombinationsprotokoll</h2>
-<p>AOD-9604 kombineras ibland med CJC-1295 + ipamorelin för ett mer komplett GH-optimeringsprotokoll som kombinerar fettförbränning (AOD-9604) med muskeltillväxt och återhämtning (GH-frisättning). Se <a href="/articles/vad-ar-peptider">Vad är peptider?</a> för mer om peptidkombinationer.</p>
+<p>AOD-9604 kombineras ibland med CJC-1295 + ipamorelin för ett mer komplett GH-optimeringsprotokoll som kombinerar fettförbränning (AOD-9604) med muskeltillväxt och återhämtning (GH-frisättning). Se <a href="/vad-ar-peptider">Vad är peptider?</a> för mer om peptidkombinationer.</p>
 
 <h2>Vanliga frågor (FAQ)</h2>
 <h3>Är AOD-9604 detsamma som HGH?</h3>
@@ -1361,7 +1361,7 @@ export const guides = [
     <a href="/articles/semaglutide-guide">Semaglutid</a>
     <a href="/articles/ipamorelin-guide">Ipamorelin</a>
     <a href="/articles/cjc-1295-guide">CJC-1295</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
   </div>
 </section>
 `
@@ -1443,7 +1443,7 @@ export const guides = [
     <a href="/articles/bpc-157-guide">BPC-157</a>
     <a href="/articles/tb-500-guide">TB-500</a>
     <a href="/articles/epithalon-guide">Epithalon</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
   </div>
 </section>
 `
@@ -1524,7 +1524,7 @@ export const guides = [
     <a href="/articles/mots-c-guide">MOTS-c</a>
     <a href="/articles/ss-31-guide">SS-31</a>
     <a href="/articles/ghk-cu-guide">GHK-Cu</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
   </div>
 </section>
 `
@@ -1728,6 +1728,8 @@ export const guides = [
 </ul>
 <p>Se <a href="/articles/tb-500-guide">TB-500-guiden</a>.</p>
 
+<p>Till reparationspeptiderna räknas också kopparpeptiden GHK-Cu, som stimulerar bildningen av kollagen och bindväv och främst har studerats för hud och sårläkning. Läs mer i vår <a href="/articles/ghk-cu-guide">guide om GHK-Cu (kopparpeptid)</a>. Kollagenpeptider har dessutom testats tillsammans med styrketräning i en randomiserad studie – se <a href="/articles/kollagen-och-hudforyngring">kollagenpeptider</a>.</p>
+
 <h2>Peptidkategori 3: Metabola och anti-kataboliska peptider</h2>
 <h3>AOD-9604 – fettförbränning utan katabolism</h3>
 <p>AOD-9604 kombineras i "body recomp"-protokoll för att maximera fettförlust utan att kompromissa muskeluppbyggnad:</p>
@@ -1758,6 +1760,7 @@ export const guides = [
 <p>Mekanisk belastning via progressiv styrketräning är den starkaste muskel-anabola signalen. Peptider förstärker denna signal men kan inte ersätta den.</p>
 
 <h2>WADA och doping</h2>
+<p>Läs också vår genomgång av <a href="/articles/forskningspeptider-lagar-eu">vad svensk lag och EU-regler säger om forskningspeptider</a>.</p>
 <p>Alla GH-frisättande peptider (GHRH, GHRP) är förbjudna av WADA och klassificeras som dopingmedel. Tävlande idrottare som använder dessa peptider riskerar diskvalifikation och fleråriga utestängningar.</p>
 
 <h2>Vanliga frågor (FAQ)</h2>
@@ -1785,7 +1788,9 @@ export const guides = [
     <a href="/articles/ghrp-2-guide">GHRP-2</a>
     <a href="/articles/bpc-157-guide">BPC-157</a>
     <a href="/articles/tb-500-guide">TB-500</a>
-    <a href="/articles/vad-ar-peptider">Vad är peptider?</a>
+    <a href="/articles/ghk-cu-guide">GHK-Cu (kopparpeptid)</a>
+    <a href="/articles/kollagen-och-hudforyngring">Kollagenpeptider</a>
+    <a href="/vad-ar-peptider">Vad är peptider?</a>
   </div>
 </section>
 `

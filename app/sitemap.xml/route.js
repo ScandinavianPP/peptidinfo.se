@@ -11,7 +11,8 @@ export async function GET() {
   const staticRoutes = ['/', '/vad-ar-peptider', '/guides', '/forskning', '/faq', '/about', '/redaktionell-policy', '/kontakt'];
 
   const items = [...guides, ...blogArticles2, ...blogArticles];
-  const seen = new Set();
+  // Slugs that have their own top-level page (the /articles/ URL redirects there).
+  const seen = new Set(['vad-ar-peptider']);
   const articleRoutes = [];
   for (const a of items) {
     if (seen.has(a.slug)) continue;

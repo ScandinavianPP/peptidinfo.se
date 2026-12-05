@@ -8,9 +8,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 META = {
     "ghk-cu-guide": {
-        "title": "GHK-Cu (kopparpeptid): guide till hud, hår och serum",
-        "summary": "Vad är GHK-Cu och fungerar kopparpeptider? Genomgång av forskningen om GHK-Cu för hud, rynkor och hår, skillnaden mellan serum och injektion och vad du bör tänka på.",
-        "updated": "2026-12-03",
+        "title": "GHK-Cu (kopparpeptid): hud, hår och köpa i Sverige",
+        "summary": "Vad är GHK-Cu och fungerar kopparpeptider? Forskningen om GHK-Cu för hud och hår, topikalt vs injektion, vad som gäller för att köpa GHK-Cu i Sverige och hur du väljer en bra produkt.",
+        "updated": "2026-12-05",
     },
     "forskningspeptider-lagar-eu": {
         "title": "Forskningspeptider och lagen – vad gäller i Sverige och EU?",
@@ -21,11 +21,11 @@ META = {
         "new": True,
     },
     "kollagen-och-hudforyngring": {
-        "title": "Kollagenpeptider för huden – rynkor, elasticitet och pigmentfläckar",
+        "title": "Kollagenpeptider: rynkor, mogen hud, pigmentfläckar och akne",
         "summary": "Vad säger forskningen om kollagenpeptider för huden? Studier och metaanalyser om rynkor, elasticitet och fukt – och vad som saknas för pigmentfläckar och akne.",
         "category": "Anti-aging",
         "date": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-05",
         "new": True,
     },
 }
