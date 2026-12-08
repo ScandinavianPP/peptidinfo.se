@@ -4,7 +4,7 @@ Den schemalagda körningen tar översta ej markerade ämnet, skriver artikeln oc
 Ägaren kan lägga till, ta bort eller flytta ämnen när som helst. Format: `- [ ] slug – arbetstitel – sökavsikt`.
 
 ## Prioriterade (hud och kosmetiska peptider – där sajten redan har visningar)
-- [ ] peptider-for-huden – Peptider för huden: vilka fungerar och vad säger forskningen? – "peptider hud", "peptider hudvård"
+- [x] peptider-for-huden – (2026-12-08) Peptider för huden: vilka fungerar och vad säger forskningen? – "peptider hud", "peptider hudvård"
 - [ ] ghk-cu-vs-retinol – GHK-Cu vs retinol: skillnader, forskning och kombination – jämförelse
 - [ ] matrixyl-palmitoyl-pentapeptid – Matrixyl (palmitoyl pentapeptid-4): vad visar studierna? – "matrixyl", "peptider rynkor"
 - [ ] argireline-hexapeptid – Argireline (acetyl hexapeptid-8): fungerar "botox i burk"? – "argireline"
